@@ -1,0 +1,7 @@
+langgraph
+langchain-groq
+langchain
+python-dotenv
+pydantic
+typing-extensions
+email-validator
